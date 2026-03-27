@@ -1,0 +1,14 @@
+{
+  "name": "reachy-mini-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/playground",
+    "build": "npm run build --workspace=apps/playground",
+    "build:package": "npm run build --workspace=packages/reachy-mini-emotions"
+  }
+}

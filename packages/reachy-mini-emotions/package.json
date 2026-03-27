@@ -1,0 +1,25 @@
+{
+  "name": "reachy-mini-emotions",
+  "version": "1.0.0",
+  "description": "Design token package for Reachy Mini robot emotion vocabulary. Fork this package to extend it for your deployment context.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["reachy-mini", "robot", "emotions", "design-tokens", "HRI"],
+  "license": "MIT"
+}

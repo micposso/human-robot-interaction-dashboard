@@ -1,0 +1,93 @@
+/* ─── Design Tokens ──────────────────────────────────────────────────────── */
+:root {
+  /* Background & Surface */
+  --color-bg: #f5f2ec;
+  --color-surface: #faf8f4;
+  --color-surface-raised: #ffffff;
+  --color-border: #e2ddd6;
+  --color-border-subtle: #ede9e2;
+
+  /* Text */
+  --color-text-primary: #1a1714;
+  --color-text-secondary: #6b6560;
+  --color-text-muted: #a09890;
+
+  /* Accent — warm amber, Reachy Mini antenna glow */
+  --color-accent: #d4820a;
+  --color-accent-light: #f5c96a;
+  --color-accent-bg: #fef3d8;
+
+  /* Emotion color tokens */
+  --color-neutral-300: #c8c4be;
+  --color-neutral-400: #9e9990;
+  --color-amber-300: #f5c96a;
+  --color-amber-400: #e8a820;
+  --color-amber-500: #c47a05;
+  --color-sky-400: #5aaddb;
+  --color-sky-600: #1a7fab;
+  --color-emerald-400: #4aba8a;
+  --color-rose-400: #e05a6a;
+  --color-violet-400: #8b6fd4;
+  --color-orange-400: #e07a30;
+
+  /* Typography */
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", "Courier New", monospace;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 3px rgba(26, 23, 20, 0.06);
+  --shadow-md: 0 4px 12px rgba(26, 23, 20, 0.08);
+  --shadow-lg: 0 8px 32px rgba(26, 23, 20, 0.12);
+}
+
+/* ─── Reset ──────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+/* ─── Utility Classes ────────────────────────────────────────────────────── */
+.mono { font-family: var(--font-mono); }
+.display { font-family: var(--font-display); }
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--color-border-subtle); }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 3px; }
